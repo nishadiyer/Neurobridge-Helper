@@ -1,0 +1,8 @@
+{
+  "name": "NeuroBridge",
+  "description": "An emotion-aware adaptive learning and empathy assistant for children, combining multimodal emotion detection, supportive chat, and personalized, calming, gamified lessons with real-time insights for caregivers to guide growth.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

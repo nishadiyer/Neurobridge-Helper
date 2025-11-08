@@ -1,0 +1,8 @@
+{
+  "emotion_label": "Anxious",
+  "confidence": 0.82,
+  "tooltip": "It looks like you might be feeling a bit worried or uncertain right now.",
+  "regulation_prompt": "It's okay to feel this way. How about we try a slow, deep breath together? In... and out.",
+  "ui_color": "rgba(196, 181, 253, 0.5)",
+  "timestamp": "2024-10-27T10:30:00Z"
+}
